@@ -5,3 +5,5 @@ keep_vars = true
 
 [placement]
 mode = "smart"
+# wrangler.toml
+name = 'wxyyds'
